@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sign Up App</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign up</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="loginAccount">Login into your account</string>
+    <string name="email_address">Email address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don’t have an account?</string>
+    <string name="heading_line1">The</string>
+    <string name="heading_line2">fastest</string>
+    <string name="heading_line3">way to travel</string>
+    <string name="register">Register</string>
+    <string name="create_account">Create your new account</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="terms_prefix">By signing up you’ve agree to</string>
+    <string name="terms_title">Our Terms of</string>
+    <string name="terms_subtitle">Use And Privacy Notice</string>
+    <string name="already_account">Already have an account?</string>
+    <string name="verification_title">Verification</string>
+    <string name="verification_subtitle">A 6-digits verification code we sent to your email \n address.</string>
+    <string name="verification_hint">Enter verification code here.</string>
+    <string name="verify_button">Verify</string>
+    <string name="didnt_receive">Didn’t receive the code?</string>
+    <string name="resend">Resend</string>
+    <string name="verified_title">Verified</string>
+    <string name="verified_subtitle">Your account has been verified \nsuccessfully.</string>
+    <string name="back_to_login">Back to login</string>
+    <string name="verified_image_desc">Verified icon</string>
+
+
+</resources>
